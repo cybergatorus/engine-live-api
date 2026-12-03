@@ -1,0 +1,12 @@
+{
+  "name": "transit-telemetry-streamer",
+  "version": "1.0.0",
+  "description": "High-frequency transit telemetry ingestion and normalization engine",
+  "main": "sync.js",
+  "scripts": {
+    "start": "node sync.js"
+  },
+  "dependencies": {
+    "playwright": "^1.48.0"
+  }
+}
